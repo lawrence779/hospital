@@ -1,0 +1,273 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f9fc;
+  color: #333;
+  
+}
+
+/* Navbar */
+nav {
+  background: #0077b6;
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 45px;
+  height: 45px;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo-text span {
+  color: #ffdd00;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+.nav-links a:hover,
+.active {
+  background: #0096c7;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #0077b6, #00b4d8);
+  color: white;
+}
+
+.hero-btn {
+  background: #ffdd00;
+  color: #333;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+.hero-btn:hover {
+  background: #ffee55;
+}
+
+/* About & Services */
+.about, .services {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.service-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.service-box {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 260px;
+}
+
+/* Forms */
+.form-section {
+  width: 90%;
+  max-width: 500px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+}
+
+form input, form select, form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  margin-top: 15px;
+  width: 100%;
+  background: #0077b6;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+form button:hover {
+  background: #0096c7;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0077b6;
+  color: white;
+  margin-top: 50px;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2 {
+  color: #0077b6;
+}
+
+ul {
+  list-style-type: square;
+}
+
+footer {
+  font-size: 15px;
+}
+footer a:hover {
+  color: #ffeb3b;  /* yellow on hover */
+  transform: scale(1.2);
+  transition: all 0.2s ease-in-out;
+}
+/* Chat Button */
+.chat-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 9999;
+}
+
+/* Chat Widget */
+.ai-chat {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  width: 350px;
+  max-height: 500px;
+  background: white;
+  border: 1px solid #0077b6;
+  border-radius: 10px;
+  display: none;
+  flex-direction: column;
+  z-index: 9999;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.ai-chat-header {
+  background: #0077b6;
+  color: white;
+  padding: 10px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.ai-chat-body {
+  padding: 10px;
+  overflow-y: auto;
+  flex-grow: 1;
+  height: 300px;
+  border-bottom: 1px solid #0077b6;
+}
+
+.ai-chat-input {
+  display: flex;
+  padding: 10px;
+}
+
+.ai-chat-input input {
+  flex-grow: 1;
+  padding: 8px;
+  border: 1px solid #0077b6;
+  border-radius: 5px;
+}
+
+.ai-chat-input button {
+  margin-left: 5px;
+  background: #0077b6;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Messages */
+.ai-msg {
+  margin: 5px 0;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+.user-msg {
+  background: #d1e7ff;
+  align-self: flex-end;
+}
+
+.bot-msg {
+  background: #e2e2e2;
+  align-self: flex-start;
+}
+#aiChat.maximized {
+  width: 90%;
+  height: 80%;
+  bottom: 50%;
+  right: 50%;
+  transform: translate(50%, 50%);
+}
+.ai-chat-header button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-left: 5px;
+}
